@@ -106,6 +106,28 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ACMA Agentic Access](https://apis.io/agentic-access/acma/acma-agentic-access/)
 
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [AccessAreaResponse](https://apis.io/schemas/acma/acma-access-area-response/)
+- [AntennaSearchResponse](https://apis.io/schemas/acma/acma-antenna-search-response/)
+- [AssignmentRangeResponse](https://apis.io/schemas/acma/acma-assignment-range-response/)
+- [CategoryListResponse](https://apis.io/schemas/acma/acma-category-list-response/)
+- [ClientSearchResponse](https://apis.io/schemas/acma/acma-client-search-response/)
+- [FourHundredMHzSearchResponse](https://apis.io/schemas/acma/acma-four-hundred-mhz-search-response/)
+- [LicenceListResponse](https://apis.io/schemas/acma/acma-licence-list-response/)
+- [LicenceSearchResponse](https://apis.io/schemas/acma/acma-licence-search-response/)
+- [RegistrationSearchResponse](https://apis.io/schemas/acma/acma-registration-search-response/)
+- [SiteByLocationResponse](https://apis.io/schemas/acma/acma-site-by-location-response/)
+- [SiteSearchResponse](https://apis.io/schemas/acma/acma-site-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Acma Context](https://apis.io/jsonld/acma/acma-context/)
+
 #### Examples (11)
 
 Example requests and responses.
@@ -184,18 +206,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.8** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 47.9** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 52.3 |
-| Contract governance | 18.2 |
-| Operational transparency | 33.3 |
+| Contract governance | 4.5 |
+| Operational transparency | 36.8 |
 | Developer ergonomics | 35.1 |
-| Access clarity | 59.6 |
+| Access clarity | 65.8 |
 
-**Agent readiness 33.9** — agent-ready
+**Agent readiness 34.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -220,10 +242,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 26.5** — Government & Public Sector
 
