@@ -1,4 +1,4 @@
-# ACMA
+# Australian Communications and Media Authority
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ The Australian Communications and Media Authority (ACMA) is the Commonwealth reg
 
 **Areas:** Telecommunications · Australia · Regulator · Spectrum · Broadcasting · Numbering · Do Not Call Register · Radio Communications · Licensing · Open Data · Government · SOAP
 
-## ACMA on APIs.io
+## Australian Communications and Media Authority on APIs.io
 
-Everything profiled for ACMA is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/acma/](https://apis.io/providers/acma/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Australian Communications and Media Authority is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/acma/](https://apis.io/providers/acma/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (8)
 
@@ -104,7 +104,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [ACMA Agentic Access](https://apis.io/agentic-access/acma/acma-agentic-access/)
+- [Australian Communications and Media Authority Agentic Access](https://apis.io/agentic-access/acma/acma-agentic-access/)
 
 #### JSON Schema (11)
 
@@ -132,17 +132,17 @@ Linked-data contexts for the provider's vocabulary.
 
 Example requests and responses.
 
-- [ACMA 400Mhz Register Search](https://apis.io/examples/acma/acma-400mhz-register-search/)
-- [ACMA Access Area](https://apis.io/examples/acma/acma-access-area/)
-- [ACMA Antenna Search](https://apis.io/examples/acma/acma-antenna-search/)
-- [ACMA Assignment Range](https://apis.io/examples/acma/acma-assignment-range/)
-- [ACMA Category List](https://apis.io/examples/acma/acma-category-list/)
-- [ACMA Client Search](https://apis.io/examples/acma/acma-client-search/)
-- [ACMA Licence List](https://apis.io/examples/acma/acma-licence-list/)
-- [ACMA Licence Search](https://apis.io/examples/acma/acma-licence-search/)
-- [ACMA Registration Search](https://apis.io/examples/acma/acma-registration-search/)
-- [ACMA Site By Location](https://apis.io/examples/acma/acma-site-by-location/)
-- [ACMA Site Search](https://apis.io/examples/acma/acma-site-search/)
+- [Australian Communications and Media Authority 400Mhz Register Search](https://apis.io/examples/acma/acma-400mhz-register-search/)
+- [Australian Communications and Media Authority Access Area](https://apis.io/examples/acma/acma-access-area/)
+- [Australian Communications and Media Authority Antenna Search](https://apis.io/examples/acma/acma-antenna-search/)
+- [Australian Communications and Media Authority Assignment Range](https://apis.io/examples/acma/acma-assignment-range/)
+- [Australian Communications and Media Authority Category List](https://apis.io/examples/acma/acma-category-list/)
+- [Australian Communications and Media Authority Client Search](https://apis.io/examples/acma/acma-client-search/)
+- [Australian Communications and Media Authority Licence List](https://apis.io/examples/acma/acma-licence-list/)
+- [Australian Communications and Media Authority Licence Search](https://apis.io/examples/acma/acma-licence-search/)
+- [Australian Communications and Media Authority Registration Search](https://apis.io/examples/acma/acma-registration-search/)
+- [Australian Communications and Media Authority Site By Location](https://apis.io/examples/acma/acma-site-by-location/)
+- [Australian Communications and Media Authority Site Search](https://apis.io/examples/acma/acma-site-search/)
 
 #### Collections (1)
 
@@ -154,40 +154,40 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [ACMA Spectrum Licensing Overlay](https://apis.io/overlays/acma/acma-spectrum-licensing-overlay/)
+- [Australian Communications and Media Authority Spectrum Licensing Overlay](https://apis.io/overlays/acma/acma-spectrum-licensing-overlay/)
 
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [ACMA API Rules](https://apis.io/rules/acma/acma-rules/)
+- [Australian Communications and Media Authority API Rules](https://apis.io/rules/acma/acma-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [ACMA Authentication](https://apis.io/security/acma/acma-authentication/)
-- [ACMA Domain Security](https://apis.io/security/acma/acma-domain-security/)
-- [ACMA Vulnerability Disclosure](https://apis.io/security/acma/acma-vulnerability-disclosure/)
+- [Australian Communications and Media Authority Authentication](https://apis.io/security/acma/acma-authentication/)
+- [Australian Communications and Media Authority Domain Security](https://apis.io/security/acma/acma-domain-security/)
+- [Australian Communications and Media Authority Vulnerability Disclosure](https://apis.io/security/acma/acma-vulnerability-disclosure/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [ACMA Plans](https://apis.io/plans/acma/acma-plans/)
-- [ACMA Price Estimates](https://apis.io/plans/acma/acma-price-estimates/)
+- [Australian Communications and Media Authority Plans](https://apis.io/plans/acma/acma-plans/)
+- [Australian Communications and Media Authority Price Estimates](https://apis.io/plans/acma/acma-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [ACMA Rate Limits](https://apis.io/rate-limits/acma/acma-rate-limits/)
+- [Australian Communications and Media Authority Rate Limits](https://apis.io/rate-limits/acma/acma-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [ACMA Finops](https://apis.io/finops/acma/acma-finops/)
+- [Australian Communications and Media Authority Finops](https://apis.io/finops/acma/acma-finops/)
 
 ## Where to find this API
 
@@ -251,7 +251,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ACMA: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Australian Communications and Media Authority: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
